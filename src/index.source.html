@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>陕西国钰演艺有限公司 | 酒店农村婚礼布幔 · 舞美灯光 · 专业音响 · 舞台搭建</title>
+  <meta name="description" content="陕西国钰演艺有限公司：专注星级酒店与品质农村婚礼现场架子布幔布置、专业舞美灯具租赁、演出级线阵音响设备与国标舞台桁架搭建。自有2000㎡仓储直出，支持吉日档期查询与在线选购财务清单。" />
+  <link rel="icon" type="image/png" href="assets/brand/favicon-64.png" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =====================================================
+       剧场级 380W 追光交汇 + GY 金属徽标激光勾勒 + 双开帷幕开场秀 (#brandIntroStage)
+       ===================================================== -->
+  <div class="brand-intro-stage" id="brandIntroStage" aria-label="国钰文化传媒品牌开场秀">
+    <!-- 左右双开剧场黑金帷幕面板 -->
+    <div class="intro-curtain intro-curtain--left" aria-hidden="true">
+      <div class="intro-beam intro-beam--left"></div>
+    </div>
+    <div class="intro-curtain intro-curtain--right" aria-hidden="true">
+      <div class="intro-beam intro-beam--right"></div>
+    </div>
+
+    <button type="button" class="intro-skip-btn" id="skipIntroBtn" aria-label="跳过开场动画">
+      <span>跳过开场</span>
+      <i aria-hidden="true">→</i>
+    </button>
+
+    <div class="intro-centerpiece">
+      <div class="intro-halo-ring" aria-hidden="true"></div>
+
+      <!-- 官方 GY. 几何徽标：支持激光描边生长 + 铂金鎏金金属扫光 -->
+      <div class="intro-emblem-box">
+        <svg class="intro-logo-svg" viewBox="0 0 352 352" aria-hidden="true">
+          <defs>
+            <linearGradient id="introMetallicGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#ffffff" />
+              <stop offset="38%" stop-color="#f5e1b5" />
+              <stop offset="72%" stop-color="#c9a055" />
+              <stop offset="100%" stop-color="#f8e8c4" />
+            </linearGradient>
+          </defs>
+          <g class="intro-svg-fill" fill="url(#introMetallicGrad)">
+            <!-- 外方框四边 -->
+            <rect class="intro-bar-piece" style="--p-idx:0" x="0" y="0" width="352" height="9" />
+            <rect class="intro-bar-piece" style="--p-idx:1" x="343" y="0" width="9" height="352" />
+            <rect class="intro-bar-piece" style="--p-idx:2" x="0" y="343" width="352" height="9" />
+            <rect class="intro-bar-piece" style="--p-idx:3" x="0" y="0" width="9" height="352" />
+            <!-- G 结构 -->
+            <rect class="intro-bar-piece" style="--p-idx:4" x="37" y="42" width="221" height="34" />
+            <rect class="intro-bar-piece" style="--p-idx:5" x="37" y="42" width="33" height="146" />
+            <rect class="intro-bar-piece" style="--p-idx:6" x="37" y="154" width="221" height="34" />
+            <rect class="intro-bar-piece" style="--p-idx:7" x="224" y="97" width="34" height="91" />
+            <rect class="intro-bar-piece" style="--p-idx:8" x="145" y="97" width="113" height="34" />
+            <!-- Y 交织结构 -->
+            <rect class="intro-bar-piece" style="--p-idx:9" x="89" y="97" width="35" height="151" />
+            <rect class="intro-bar-piece" style="--p-idx:10" x="89" y="213" width="223" height="35" />
+            <rect class="intro-bar-piece" style="--p-idx:11" x="277" y="97" width="35" height="207" />
+            <rect class="intro-bar-piece" style="--p-idx:12" x="89" y="270" width="223" height="34" />
+            <!-- 左下角方印点 -->
+            <rect class="intro-bar-piece intro-bar-dot" style="--p-idx:13" x="37" y="270" width="31" height="34" />
+          </g>
+        </svg>
+        <div class="intro-sheen-sweep" aria-hidden="true"></div>
+      </div>
+
+      <!-- 官方「國鈺傳媒」书法真迹字标 -->
+      <div class="intro-calligraphy-wrap">
+        <img src="assets/brand/logo-text.png" alt="國鈺傳媒" class="intro-calligraphy-img" />
+      </div>
+
+      <div class="intro-laser-divider" aria-hidden="true"></div>
+      <p class="intro-tagline">GUOYU CULTURE &amp; STAGE ART · 殿堂级婚礼布幔与声光舞美工程</p>
+    </div>
+  </div>
+
+  <!-- 顶部流金滚动进度条 -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 顶部悬浮多栏目导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" data-switch-view="home" aria-label="陕西国钰演艺有限公司 返回首页总览">
+        <span class="brand-emblem brand-emblem--official" aria-hidden="true">
+          <img src="assets/brand/logo-mark.png" alt="" class="brand-logo-img" />
+        </span>
+        <div class="brand-text">
+          <span class="brand-name" data-bind="brandName">陕西国钰演艺有限公司</span>
+          <span class="brand-sub" data-bind="brandEn">GUOYU CULTURE &amp; STAGE ART</span>
+        </div>
+      </a>
+
+      <!-- 五大独立栏目切换主导航 -->
+      <nav class="main-nav" id="mainNav" aria-label="顶部栏目主导航">
+        <button type="button" class="nav-col-btn is-active" data-view-tab="home">首页总览</button>
+        <button type="button" class="nav-col-btn" data-view-tab="catalog">方案与设备</button>
+        <button type="button" class="nav-col-btn" data-view-tab="schedule">吉日档期与口碑</button>
+        <button type="button" class="nav-col-btn" data-view-tab="order">
+          <span>选购财务单</span>
+          <b class="nav-cart-badge" id="navCartCount" hidden>0</b>
+        </button>
+        <button type="button" class="nav-col-btn" data-view-tab="support">问答与联系</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-gold btn-sm" data-open-contact="档期与方案定制咨询">
+          <span>预约档期</span>
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="展开栏目菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 移动端顶部横向多栏目秒切栏（手机打开直接可见五大栏目） -->
+    <div class="mobile-col-strip" id="mobileColStrip" aria-label="手机端栏目切换栏">
+      <button type="button" class="m-col-chip is-active" data-view-tab="home">首页总览</button>
+      <button type="button" class="m-col-chip" data-view-tab="catalog">方案与设备</button>
+      <button type="button" class="m-col-chip" data-view-tab="schedule">吉日与口碑</button>
+      <button type="button" class="m-col-chip" data-view-tab="order">选购财务单</button>
+      <button type="button" class="m-col-chip" data-view-tab="support">问答与联系</button>
+    </div>
+  </header>
+
+  <!-- 移动端全屏抽屉导航 -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-logo-lockup">
+        <img src="assets/brand/logo-full.png" alt="國鈺傳媒 Logo" class="mobile-nav-logo" />
+        <div class="mobile-nav-brand">GUOYU CULTURE &amp; STAGE ART · 五大栏目导览</div>
+      </div>
+      <button type="button" class="mobile-nav-link" data-switch-view="home">01 · 首页品牌总览</button>
+      <button type="button" class="mobile-nav-link" data-switch-view="catalog">02 · 方案与设备展厅</button>
+      <button type="button" class="mobile-nav-link" data-switch-view="schedule">03 · 吉日档期查询与主家口碑</button>
+      <button type="button" class="mobile-nav-link" data-switch-view="order">04 · 在线选购与财务结算清单</button>
+      <button type="button" class="mobile-nav-link" data-switch-view="support">05 · 筹备指南、问答与联系我们</button>
+      <div class="mobile-nav-cta">
+        <button type="button" class="btn btn-gold btn-block" data-open-contact="档期与方案定制咨询">微信 / 电话一键咨询</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- =================================================================
+         栏目 01：首页总览 (data-view="home") —— 纯粹大气品牌门面，零杂乱堆砌
+         ================================================================= -->
+    <div class="column-view is-active" data-view="home">
+      <section class="hero" id="heroSection">
+        <div class="hero-media">
+          <img src="assets/images/scene-champagne-dome.jpg" alt="国钰文化传媒香槟金穹顶垂幔与水晶吊灯婚礼实景" class="hero-img" id="heroParallaxImg" />
+          <div class="hero-overlay"></div>
+          <canvas class="hero-particles" id="stageParticles" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="hero-watermark" aria-hidden="true">
+          <img src="assets/brand/logo-mark.png" alt="" class="hero-watermark-logo" />
+          <span>GUOYU STAGE</span>
+        </div>
+
+        <div class="container hero-stage-grid">
+          <div class="hero-main-col">
+            <div class="hero-pill" data-anim="badge-pop">
+              <span class="pill-dot"></span>
+              <span>国钰文化传媒 · 一站式婚礼布幔与声光舞美工程</span>
+            </div>
+
+            <p class="hero-eyebrow" data-anim="fade-up" data-delay="80">HOTEL &amp; RURAL DRAPERY · LIGHTING · LINE-ARRAY AUDIO · TRUSS</p>
+
+            <h1 class="hero-title" data-anim="title-reveal" data-delay="120">
+              <span class="title-mask"><span class="title-line">以殿堂级<em class="text-gold-gradient">声光与布幔</em></span></span>
+              <span class="title-mask"><span class="title-line title-line--2">重塑每一场盛典排面</span></span>
+            </h1>
+
+            <p class="hero-subtitle" data-anim="fade-up" data-delay="300">
+              专注星级酒店宴会厅与品质农村院坝婚礼现场布置，融汇高定垂幔造型、380W 舞美光束矩阵、演出级线阵音响与国标铝合金舞台桁架，自有 2000㎡ 仓储直出。
+            </p>
+
+            <div class="hero-actions" data-anim="pop-up" data-delay="400">
+              <button type="button" class="btn btn-gold btn-lg" data-switch-view="catalog">
+                <span>进入方案与设备展厅</span>
+                <span class="btn-arrow" aria-hidden="true">→</span>
+              </button>
+              <button type="button" class="btn btn-glass btn-lg" data-switch-view="schedule">
+                <span>📅 查询结婚吉日档期</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 右侧悬浮层叠3D视差舞台橱窗 -->
+          <div class="hero-showcase-stack">
+            <button type="button" class="stack-card stack-card--primary" data-open-drawer="decor" data-parallax="-0.07" data-anim="pop-up" data-delay="240" aria-label="打开婚礼现场实景布置抽屉">
+              <img src="assets/images/scene-red-runway.jpg" alt="国钰暗场红丝绒高定垂幔与光影T台实景" />
+              <div class="stack-card-label">
+                <span>6大实景色系 · 点击展开 ↗</span>
+                <strong>酒店/农村/出阁实景布幔</strong>
+              </div>
+            </button>
+
+            <button type="button" class="stack-card stack-card--secondary" data-open-drawer="lighting" data-parallax="0.09" data-anim="slide-left" data-delay="380" aria-label="打开舞美光束灯具抽屉">
+              <img src="assets/images/light-fixture-2.jpg" alt="380W专业舞美光束灯" />
+              <div class="stack-card-label">
+                <span>380W MATRIX ↗</span>
+                <strong>专业舞美光束灯具库</strong>
+              </div>
+            </button>
+
+            <button type="button" class="stack-card stack-card--floating-chip" data-open-drawer="audio" data-anim="badge-pop" data-delay="520" aria-label="打开演出级线阵音响抽屉">
+              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+              <div>
+                <strong>演出级线阵声场 ↗</strong>
+                <span>点击查看音箱与调音台配置</span>
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- 底部动态跳动计数器舱 -->
+        <div class="container hero-metrics-wrap">
+          <div class="hero-metrics" data-anim="pop-up" data-delay="460">
+            <div class="metric-item">
+              <span class="metric-num"><span data-counter="800">800</span><small>+</small></span>
+              <span class="metric-label">场酒店与农村品质盛典</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num"><span data-counter="2000">2000</span><small>㎡</small></span>
+              <span class="metric-label">自有布幔声光设备仓</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num"><span data-counter="20">20</span><small>+</small></span>
+              <span class="metric-label">种高定布幔色系造型</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <span class="metric-num"><span data-counter="100">100</span><small>%</small></span>
+              <span class="metric-label">提前搭建与专人控台</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 公司简介（置顶新增）：高端品牌公司简介 -->
+      <section class="section company-intro-section" id="companyIntro">
+        <div class="ci-bg-glow" aria-hidden="true"></div>
+        <div class="container">
+          <div class="ci-head" data-anim="fade-up">
+            <span class="ci-kicker">ABOUT GUOYU · 关于国钰</span>
+            <h2 class="ci-title">公司<span class="text-gold-gradient">简介</span></h2>
+            <div class="ci-divider" aria-hidden="true"><span></span><i>❖</i><span></span></div>
+            <p class="ci-sub">专业庆典策划 · 文艺演出 · 演出设备租赁 &nbsp;一站式服务机构</p>
+          </div>
+
+          <div class="ci-layout">
+            <aside class="ci-aside" data-anim="fade-up">
+              <div class="ci-brand-card">
+                <span class="ci-since">SINCE 2006</span>
+                <h3 class="ci-company">陕西国钰演艺有限公司</h3>
+                <p class="ci-company-en">SHAANXI GUOYU PERFORMING ARTS CO., LTD.</p>
+                <blockquote class="ci-quote">
+                  <p>“诚赢天下客”</p>
+                  <cite>工作理念</cite>
+                </blockquote>
+                <blockquote class="ci-quote">
+                  <p>“传媒新时代，精彩每一天”</p>
+                  <cite>企业精神</cite>
+                </blockquote>
+              </div>
+            </aside>
+
+            <div class="ci-main" data-anim="fade-up" data-delay="120">
+              <p class="ci-lead">陕西国钰演艺有限公司成立于 <b>2006 年</b>，是一家集各类庆典活动<b>策划、组织、实施</b>，文艺演出，演出设备租赁为一体的规范化、专业化公司。</p>
+              <div class="ci-depts">
+                <span>业务咨询部</span><span>设计策划部</span><span>方案执行部</span><span>后期制作部</span><span>客户服务部</span>
+              </div>
+              <p>公司拥有多支长期奋斗在庆典服务行业一线、经验丰富的<b>专业策划团队、商业庆典包装团队、演出服务团队</b>，拥有宝鸡地区一流的音响、灯光、LED 显示屏等演出设备。</p>
+              <p>自成立以来，公司坚定文化自信，紧紧围绕举旗帜、聚民心、育新人、兴文化、展形象的使命任务，发挥文化引领新风尚，专注于为企业、机关、社会各界的各类庆典活动提供全方位服务。</p>
+              <p>近年来先后在西北地区承办大中小型庆典、演唱会等活动<b>数百场次</b>，赢得社会各界广泛关注与一致好评。</p>
+              <p class="ci-motto">路虽远，行则将至 —— 高起点定位 · 高标准服务 · 高质量发展</p>
+            </div>
+          </div>
+
+          <div class="ci-stats" data-anim="curtain">
+            <div class="ci-stat"><span class="ci-stat-num">2006</span><span class="ci-stat-label">公司成立</span></div>
+            <div class="ci-stat"><span class="ci-stat-num">200<small>万</small></span><span class="ci-stat-label">注册资金</span></div>
+            <div class="ci-stat"><span class="ci-stat-num">5<small>大</small></span><span class="ci-stat-label">职能部室</span></div>
+            <div class="ci-stat"><span class="ci-stat-num">数百<small>场</small></span><span class="ci-stat-label">大型庆典承办</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 我们搭建的婚礼现场实拍视频 -->
+      <section class="section wedding-video-section" id="weddingVideos">
+        <div class="container">
+          <div class="section-head-centered" data-anim="fade-up">
+            <span class="chapter-pill">LIVE WEDDING FOOTAGE · 真实婚礼搭建实录</span>
+            <h2 class="section-title">我们搭建的婚礼现场实拍</h2>
+            <p class="section-desc">以下视频均为国钰团队真实搭建的婚礼现场实拍，直击布幔、舞美灯光、线阵音响与舞台的整体落地效果。</p>
+          </div>
+
+          <div class="wedding-video-grid">
+            <div class="wedding-video-card" data-anim="pop-up">
+              <video class="wedding-video" controls playsinline preload="metadata" poster="assets/images/wedding-scene-1-poster.jpg">
+                <source src="assets/video/wedding-scene-1.mp4" type="video/mp4" />
+                您的浏览器不支持 HTML5 视频播放。
+              </video>
+              <span class="wedding-video-caption">婚礼现场实拍 · 01</span>
+            </div>
+            <div class="wedding-video-card" data-anim="pop-up" data-delay="120">
+              <video class="wedding-video" controls playsinline preload="metadata" poster="assets/images/wedding-scene-2-poster.jpg">
+                <source src="assets/video/wedding-scene-2.mp4" type="video/mp4" />
+                您的浏览器不支持 HTML5 视频播放。
+              </video>
+              <span class="wedding-video-caption">婚礼现场实拍 · 02</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 无界流动金带 Marquee Ticker -->
+      <div class="marquee-band" aria-label="国钰文化传媒核心业务流动展示">
+        <div class="marquee-track">
+          <div class="marquee-group">
+            <span><b>❖</b> 国钰文化传媒 GUOYU MEDIA</span>
+            <span><b>❖</b> 星级酒店与农村院坝全包架子布幔</span>
+            <span><b>❖</b> 380W 光束摇头灯与高显指面光矩阵</span>
+            <span><b>❖</b> 高声压演出级线性阵列音响与 MIDAS 数字调音</span>
+            <span><b>❖</b> 国标铝合金龙门桁架与毫米级调平舞台</span>
+            <span><b>❖</b> 自有 2000㎡ 仓储直出 · 免费上门勘测场地</span>
+          </div>
+          <div class="marquee-group" aria-hidden="true">
+            <span><b>❖</b> 国钰文化传媒 GUOYU MEDIA</span>
+            <span><b>❖</b> 星级酒店与农村院坝全包架子布幔</span>
+            <span><b>❖</b> 380W 光束摇头灯与高显指面光矩阵</span>
+            <span><b>❖</b> 高声压演出级线性阵列音响与 MIDAS 数字调音</span>
+            <span><b>❖</b> 国标铝合金龙门桁架与毫米级调平舞台</span>
+            <span><b>❖</b> 自有 2000㎡ 仓储直出 · 免费上门勘测场地</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 限时婚期礼遇黑金优惠券横幅 -->
+      <section class="coupon-banner-section" id="couponSection">
+        <div class="container">
+          <div class="vip-voucher-ticket" data-anim="pop-up">
+            <div class="voucher-notch voucher-notch--top" aria-hidden="true"></div>
+            <div class="voucher-notch voucher-notch--bottom" aria-hidden="true"></div>
+
+            <div class="voucher-stub-value">
+              <img src="assets/brand/logo-mark.png" alt="" class="voucher-brand-seal" aria-hidden="true" />
+              <span class="voucher-stub-en">VIP CASH VOUCHER</span>
+              <strong class="voucher-amount" id="couponAmountDisplay">¥ 600</strong>
+              <span class="voucher-remaining-pill">本期剩余 <b id="couponRemainingDisplay">12</b> 张</span>
+            </div>
+
+            <div class="voucher-perforation" aria-hidden="true"></div>
+
+            <div class="voucher-stub-body">
+              <div class="voucher-info">
+                <span class="voucher-eyebrow" id="couponTagDisplay">LIMITED WEDDING VOUCHER · 档期礼遇</span>
+                <h2 class="voucher-title" id="couponTitleDisplay">新客预约锁档 · 专属舞美现金抵扣券</h2>
+                <p class="voucher-condition" id="couponConditionDisplay">
+                  酒店/农村布幔布置或灯光音响组合满 ¥4,800 直接抵扣，另享免费上门勘测场地
+                </p>
+              </div>
+
+              <div class="voucher-cta-col">
+                <button type="button" class="btn btn-gold btn-lg" data-open-coupon>
+                  <span id="couponBtnTextDisplay">立即登记领取优惠券</span>
+                  <span class="btn-arrow" aria-hidden="true">→</span>
+                </button>
+                <span class="voucher-micro-hint">填写婚期与联系方式即刻生成专属核销码</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 四大核心业务横向手风琴画幅 -->
+      <section class="section pillars-section" id="pillars">
+        <div class="container">
+          <div class="editorial-split-head">
+            <div class="editorial-title-block" data-anim="slide-right">
+              <div class="chapter-row">
+                <span class="chapter-num">01</span>
+                <span class="section-eyebrow">FOUR CORE PILLARS</span>
+              </div>
+              <h2 class="section-title">四大核心业务版图</h2>
+            </div>
+
+            <div class="editorial-desc-block" data-anim="slide-left" data-delay="100">
+              <p class="section-desc">
+                涵盖<strong>婚礼现场实景布置、380W 专业舞美灯光、演出级线阵音响、国标舞台桁架</strong>四大业务，自有 2000㎡ 仓储一站式直出。
+              </p>
+              <div class="pillars-head-btns">
+                <button type="button" class="btn btn-gold btn-sm" data-switch-view="catalog">
+                  <span>进入方案与设备展厅 →</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-accordion" id="pillarsAccordion" data-anim="curtain"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================
+         栏目 02：方案与设备展厅 (data-view="catalog") —— 独立图鉴展厅 + 场景智能速配
+         ================================================================= -->
+    <div class="column-view" data-view="catalog" hidden>
+      <section class="column-hero-banner">
+        <div class="container">
+          <div class="col-breadcrumb">
+            <button type="button" data-switch-view="home">首页总览</button>
+            <span>/</span>
+            <strong>方案与设备展厅</strong>
+          </div>
+          <span class="col-banner-en">COLUMN 02 · PACKAGES &amp; HARDWARE SHOWROOM</span>
+          <h1 class="col-banner-title">方案报价与硬核设备展厅</h1>
+          <p class="col-banner-desc">
+            精选国钰酒店、农村及出阁婚礼现场实景布置案例，同步展示 2000㎡ 自有仓 380W 光束灯具、演出级线阵音响与国标舞台桁架透明报价。
+          </p>
+        </div>
+      </section>
+
+      <!-- 独立分类展厅大图网格 -->
+      <section class="section showroom-section">
+        <div class="container">
+          <div class="showroom-toolbar">
+            <div class="showroom-tabs" role="tablist" id="showroomTabs">
+              <button type="button" class="showroom-tab is-active" data-sfilter="all">全部展厅 (11)</button>
+              <button type="button" class="showroom-tab" data-sfilter="decor">婚礼实景布置 (6)</button>
+              <button type="button" class="showroom-tab" data-sfilter="lighting">380W舞美灯光设备 (2)</button>
+              <button type="button" class="showroom-tab" data-sfilter="audio">演出级线阵音响 (2)</button>
+              <button type="button" class="showroom-tab" data-sfilter="stage">国标舞台与桁架 (1)</button>
+            </div>
+            <button type="button" class="btn btn-gold btn-sm" data-switch-view="order">
+              <span>🧾 前往选购财务结算台</span>
+            </button>
+          </div>
+
+          <!-- 新增：婚礼现场布置色系与场景二级精细分类条 -->
+          <div class="decor-subfilter-bar" id="decorSubFilterBar" aria-label="婚礼场景布置风格细分">
+            <span class="subfilter-label">❖ 实景风格筛选：</span>
+            <button type="button" class="subfilter-chip is-active" data-dsub="all">全部实景风格 (6)</button>
+            <button type="button" class="subfilter-chip" data-dsub="champagne">✨ 香槟与韩系轻奢 (2)</button>
+            <button type="button" class="subfilter-chip" data-dsub="red-dark">🔥 暗场红金舞美风 (2)</button>
+            <button type="button" class="subfilter-chip" data-dsub="rural-outdoor">🏡 农村院坝/户外红韵 (1)</button>
+            <button type="button" class="subfilter-chip" data-dsub="chinese-chuge">🏮 国风出阁与喜宴 (1)</button>
+          </div>
+
+          <div class="showroom-grid" id="showroomGrid">
+            <!-- 由 app.js 渲染 6 款真实婚礼场景 + 5 款硬核设备大图卡片 -->
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =================================================================
+         栏目 03（全新补充板块）：吉日档期查询 & 主家真实口碑 (data-view="schedule")
+         ================================================================= -->
+    <div class="column-view" data-view="schedule" hidden>
+      <section class="column-hero-banner">
+        <div class="container">
+          <div class="col-breadcrumb">
+            <button type="button" data-switch-view="home">首页总览</button>
+            <span>/</span>
+            <strong>吉日档期与口碑</strong>
+          </div>
+          <span class="col-banner-en">COLUMN 03 · AUSPICIOUS WEDDING CALENDAR &amp; REVIEWS</span>
+          <h1 class="col-banner-title">结婚吉日档期查询与主家口碑</h1>
+          <p class="col-banner-desc">
+            自有 2000㎡ 设备仓每日可同步承接多场婚宴盛典；黄道吉日主力灯光师与调音师档期紧俏，建议提前查询锁定。
+          </p>
+        </div>
+      </section>
+
+      <!-- 补充板块一：交互式婚期吉日查询日历 -->
+      <section class="section calendar-section">
+        <div class="container">
+          <div class="editorial-split-head">
+            <div class="editorial-title-block">
+              <div class="chapter-row">
+                <span class="chapter-num">01</span>
+                <span class="section-eyebrow">AUSPICIOUS DATE CHECKER</span>
+              </div>
+              <h2 class="section-title">热门嫁娶吉日查询</h2>
+            </div>
+            <div class="editorial-desc-block">
+              <p class="section-desc" style="margin-bottom: 10px;">
+                收录 <strong>2026年12月—2027年12月老黄历「宜嫁娶」吉日</strong>（含农历与冲煞参考），点击日期即可查看当日吉日好话并一键锁定档期。
+              </p>
+              <div class="cal-legend">
+                <span><i class="leg-dot leg-dot--ausp"></i> 老黄历宜嫁娶吉日</span>
+                <span><i class="leg-dot leg-dot--ok"></i> 平日可约 · 宜庆典乔迁</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="calendar-workspace">
+            <div class="calendar-card">
+              <div class="calendar-topbar">
+                <button type="button" class="cal-nav-btn" id="calPrevMonthBtn" aria-label="上一个月">← 上月</button>
+                <strong class="cal-month-title" id="calMonthTitle">2027年 05月</strong>
+                <button type="button" class="cal-nav-btn" id="calNextMonthBtn" aria-label="下一个月">下月 →</button>
+              </div>
+
+              <div class="cal-quick-months" id="calQuickMonths">
+                <!-- 由 app.js 生成近期及旺季快捷月份按钮 -->
+              </div>
+
+              <div class="cal-weekdays">
+                <span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span>
+              </div>
+
+              <div class="cal-days-grid" id="calendarDaysGrid">
+                <!-- 由 app.js 动态渲染月历与吉日角标 -->
+              </div>
+            </div>
+
+            <!-- 右侧：所选日期吉日好话与一键锁档卡 -->
+            <aside class="date-detail-card" id="selectedDatePanel">
+              <!-- 由 app.js 根据所点日期实时渲染 -->
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 补充板块二：真实办酒主家与合作方落地口碑档案墙 -->
+      <section class="section reviews-section">
+        <div class="container">
+          <div class="section-head-centered">
+            <span class="chapter-pill">AUTHENTIC HOST ARCHIVES · 落地实录与口碑</span>
+            <h2 class="section-title">800+ 场酒店与乡村盛典 · 真实主家反馈</h2>
+            <p class="section-desc">精选本地酒店、农村院坝、乡镇广场及企业庆典的真实落地回访评价。</p>
+          </div>
+
+          <div class="reviews-grid" id="reviewsGrid">
+            <!-- 由 app.js 渲染 6 个真实场景落地评价档案 -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================
+         栏目 05：在线选购清单与财务报表 (data-view="order") —— 独立专属栏目，清爽不突兀！
+         ================================================================= -->
+    <div class="column-view" data-view="order" hidden>
+      <section class="column-hero-banner">
+        <div class="container">
+          <div class="col-breadcrumb">
+            <button type="button" data-switch-view="home">首页总览</button>
+            <span>/</span>
+            <strong>选购财务单</strong>
+          </div>
+          <span class="col-banner-en">COLUMN 04 · CUSTOM SELECTION &amp; FINANCIAL STATEMENT</span>
+          <h1 class="col-banner-title">在线选购配置与财务结算单</h1>
+          <p class="col-banner-desc">
+            勾选所需的婚礼布置、舞美灯光、线阵音响或舞台桁架项目，系统自动核算金额并生成正式《舞美配置与财务结算清单》，方便核对与安排备货。
+          </p>
+        </div>
+      </section>
+
+      <section class="section order-builder-section" id="orderBuilder">
+        <div class="container">
+          <div class="order-builder-grid">
+            <!-- 左侧：分类选购勾选面板 -->
+            <div class="order-catalog-panel">
+              <div class="order-filter-bar" role="tablist" aria-label="选购分类筛选" id="orderCatTabs">
+                <button type="button" class="order-cat-pill is-active" data-ocat="all">全部可选 (15)</button>
+                <button type="button" class="order-cat-pill" data-ocat="decor">婚礼实景布置 (6)</button>
+                <button type="button" class="order-cat-pill" data-ocat="lighting">舞美灯光 (3)</button>
+                <button type="button" class="order-cat-pill" data-ocat="audio">线阵音响 (3)</button>
+                <button type="button" class="order-cat-pill" data-ocat="stage">舞台桁架与增配 (3)</button>
+              </div>
+
+              <div class="order-selectable-list" id="orderSelectableList"></div>
+            </div>
+
+            <!-- 右侧：实时财务汇总与按需布置信息提交台 -->
+            <aside class="order-checkout-panel">
+              <div class="checkout-card">
+                <div class="checkout-card-head">
+                  <div>
+                    <span class="checkout-eyebrow">LIVE STATEMENT PREVIEW</span>
+                    <h3>已选配置与财务核算单</h3>
+                  </div>
+                  <button type="button" class="checkout-clear-btn" id="clearCartBtn" hidden>清空重选</button>
+                </div>
+
+                <div class="checkout-selected-box" id="orderSelectedSummary"></div>
+
+                <div class="checkout-totals-box">
+                  <div class="totals-row">
+                    <span>选购项目合计 (<b id="orderSelectedCount">0</b> 项)</span>
+                    <strong id="orderSubtotalText">¥ 0</strong>
+                  </div>
+
+                  <div class="totals-voucher-row" id="orderVoucherRow">
+                    <label class="voucher-apply-check">
+                      <input type="checkbox" id="applyCouponCheckbox" />
+                      <span>使用优惠券抵扣 (<em id="checkoutCouponHint">满 ¥4,800 立减 ¥600</em>)</span>
+                    </label>
+                    <input type="text" id="orderVoucherCodeInput" class="voucher-mini-input" placeholder="核销码（选填）" maxlength="30" />
+                  </div>
+
+                  <div class="totals-row totals-row--discount" id="orderDiscountRow" hidden>
+                    <span>礼遇优惠减免</span>
+                    <strong id="orderDiscountText">- ¥ 0</strong>
+                  </div>
+
+                  <div class="totals-row totals-row--grand">
+                    <span>预计结算总额</span>
+                    <div class="grand-price-col">
+                      <strong id="orderFinalTotalText">¥ 0</strong>
+                      <small id="orderFinalUpperText">人民币大写：零元整</small>
+                    </div>
+                  </div>
+                </div>
+
+                <form id="customerOrderForm" class="order-submit-form" novalidate>
+                  <div class="order-form-divider"><span>填写客户与场地布置信息</span></div>
+
+                  <div class="form-row-2">
+                    <label class="form-field">
+                      <span>客户姓名 <i>*</i></span>
+                      <input type="text" id="ordName" required maxlength="30" placeholder="如：王先生 / 陈女士" />
+                    </label>
+                    <label class="form-field">
+                      <span>联系电话 / 微信 <i>*</i></span>
+                      <input type="text" id="ordPhone" required maxlength="30" placeholder="用于核对档期与订单" />
+                    </label>
+                  </div>
+
+                  <div class="form-row-2">
+                    <label class="form-field">
+                      <span>婚期 / 用场日期 <i>*</i></span>
+                      <input type="date" id="ordDate" required />
+                    </label>
+                    <label class="form-field">
+                      <span>场地类型与预计桌数</span>
+                      <input type="text" id="ordVenueTables" maxlength="50" placeholder="如：院坝38桌 / 酒店25桌" />
+                    </label>
+                  </div>
+
+                  <div class="form-row-2">
+                    <label class="form-field">
+                      <span>搭建场地详细地址 <i>*</i></span>
+                      <input type="text" id="ordAddress" required maxlength="140" placeholder="如：XX酒店3楼 / XX镇XX村" />
+                    </label>
+                    <label class="form-field">
+                      <span>布置色系 / 风格偏好</span>
+                      <select id="ordColor">
+                        <option value="香槟金 + 水晶轻奢风（殿堂仪式）" selected>香槟金 + 水晶轻奢风（殿堂仪式）</option>
+                        <option value="暗场红丝绒 + 流金星光风">暗场红丝绒 + 流金星光风</option>
+                        <option value="农村/户外双层红纱 + 玫瑰花塔">农村/户外双层红纱 + 玫瑰花塔</option>
+                        <option value="国风朱砂红 + 竹韵双喜（出阁/中式喜宴）">国风朱砂红 + 竹韵双喜（出阁/中式喜宴）</option>
+                        <option value="韩系奶油香槟 + 森系铃兰飘纱">韩系奶油香槟 + 森系铃兰飘纱</option>
+                        <option value="无需布幔（仅租赁灯光/音响/舞台硬件）">无需布幔（仅租赁灯光/音响/舞台）</option>
+                        <option value="按商议色系定制（详见备注）">按商议色系定制（详见备注）</option>
+                      </select>
+                    </label>
+                  </div>
+
+                  <label class="form-field">
+                    <span>现场布置要求与商议备注</span>
+                    <textarea id="ordSetupNote" rows="2" maxlength="400" placeholder="如：院坝东面老墙需全遮挡，舞台搭 8×4 米，前一天下午进场试音..."></textarea>
+                  </label>
+
+                  <div class="form-error" id="orderFormError" role="alert"></div>
+
+                  <button type="submit" class="btn btn-gold btn-block btn-lg" id="orderSubmitBtn">
+                    <span>生成正式财务结算清单</span>
+                    <span class="btn-arrow" aria-hidden="true">→</span>
+                  </button>
+                </form>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =================================================================
+         栏目 06：筹备时间表、高频问答与联系预约 (data-view="support")
+         ================================================================= -->
+    <div class="column-view" data-view="support" hidden>
+      <section class="column-hero-banner">
+        <div class="container">
+          <div class="col-breadcrumb">
+            <button type="button" data-switch-view="home">首页总览</button>
+            <span>/</span>
+            <strong>问答与联系预约</strong>
+          </div>
+          <span class="col-banner-en">COLUMN 05 · PREP GUIDE, FAQ &amp; VIP RESERVATION</span>
+          <h1 class="col-banner-title">筹备时间表、常见问答与档期预约</h1>
+          <p class="col-banner-desc">
+            第一次办酒毫无头绪？对照下方四阶段筹备节点轻松推进，或直接致电/添加官方微信由统筹顾问一对一协助。
+          </p>
+        </div>
+      </section>
+
+      <!-- 补充板块四：办酒主家四阶段省心筹备时间表 -->
+      <section class="section prep-guide-section">
+        <div class="container">
+          <div class="section-head-centered">
+            <span class="chapter-pill">WEDDING PREP COUNTDOWN · 办酒筹备节点指南</span>
+            <h2 class="section-title">主家与新人 · 四阶段省心筹备时间表</h2>
+          </div>
+
+          <div class="prep-steps-grid">
+            <div class="prep-step-card">
+              <span class="prep-when">STAGE 01 · 提前 1～3 个月</span>
+              <h3>查询吉日并锁定主力班组</h3>
+              <p>确定婚期后优先联系国钰查档，锁定当天资深灯光师、MIDAS调音师与心仪色系布幔库存。</p>
+            </div>
+            <div class="prep-step-card">
+              <span class="prep-when">STAGE 02 · 提前 15～30 天</span>
+              <h3>免费上门勘测与敲定清单</h3>
+              <p>工程师上门测量酒店层高柱位或农村院坝长宽、平整度与三相/家用电源点，确认最终选购清单。</p>
+            </div>
+            <div class="prep-step-card">
+              <span class="prep-when">STAGE 03 · 婚礼前 1 天</span>
+              <h3>仓储整烫出库与提前进场</h3>
+              <p>布幔高温整烫、灯具音箱联机测试装车；农村及允许进场的酒店提前一日搭架调平、吊装对光试音。</p>
+            </div>
+            <div class="prep-step-card">
+              <span class="prep-when">STAGE 04 · 婚礼吉日当天</span>
+              <h3>全程专人控台至圆满礼成</h3>
+              <p>灯光师与调音师提前就位配合司仪彩排，典礼全程丝滑切歌追光，宴席圆满结束后统一安全撤场。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 高频问答 FAQ -->
+      <section class="section faq-section" id="faq">
+        <div class="container faq-container">
+          <div class="editorial-split-head">
+            <div class="editorial-title-block">
+              <div class="chapter-row">
+                <span class="chapter-num">02</span>
+                <span class="section-eyebrow">FREQUENTLY ASKED QUESTIONS</span>
+              </div>
+              <h2 class="section-title">婚期筹备高频问答</h2>
+            </div>
+            <div class="editorial-desc-block">
+              <p class="section-desc" style="margin-bottom: 0;">
+                整理了新人与办酒主家最关心的 5 个核心问题，<strong>点击问题即可展开详细解答</strong>。
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-accordion" id="faqAccordion"></div>
+        </div>
+      </section>
+
+      <!-- VIP 微信名片与 24h 热线 -->
+      <section class="section contact-finale spotlight-zone" id="contact">
+        <div class="finale-spotlight" aria-hidden="true"></div>
+        <div class="container">
+          <div class="contact-card">
+            <div class="contact-corner contact-corner--tl" aria-hidden="true"></div>
+            <div class="contact-corner contact-corner--br" aria-hidden="true"></div>
+
+            <div class="contact-info">
+              <div class="chapter-row">
+                <span class="chapter-num">03</span>
+                <span class="section-eyebrow">VIP RESERVATION &amp; INQUIRY</span>
+              </div>
+              <h2 class="section-title">预约免费场地勘测与档期报价</h2>
+              <p class="contact-lead">
+                无论是<strong>酒店/农村全套架子布幔布置</strong>，还是<strong>单项舞美灯光、演出级线阵音响、舞台桁架租赁</strong>，欢迎随时致电或添加官方微信，即刻获取专属明细报价单。
+              </p>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon" aria-hidden="true">☎</div>
+                  <div class="method-content">
+                    <div class="method-label">24h 档期咨询热线（手机点击直接拨打）</div>
+                    <div class="method-row">
+                      <a href="tel:13609176488" class="method-value" data-phone-link data-bind="phoneDisplay">136-0917-6488</a>
+                      <button type="button" class="btn btn-outline btn-xs" data-copy-phone>复制号码</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon" aria-hidden="true">✦</div>
+                  <div class="method-content">
+                    <div class="method-label">官方业务微信（添加请备注：婚期 + 场地）</div>
+                    <div class="method-row">
+                      <span class="method-value" data-bind="wechatId">WX13609176488</span>
+                      <button type="button" class="btn btn-gold btn-xs" data-copy-wechat>一键复制微信号</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-meta">
+                <div class="meta-item"><span class="meta-dot"></span><strong>服务范围：</strong><span data-bind="serviceArea">本市星级酒店及周边乡镇农村（全城及下乡均可免费勘测搭建）</span></div>
+                <div class="meta-item"><span class="meta-dot"></span><strong>服务时间：</strong><span data-bind="workHours">每日 08:30 - 22:00（节假日与吉日全天候接单）</span></div>
+                <div class="meta-item"><span class="meta-dot"></span><strong>仓储实力：</strong><span data-bind="address">自有 2000㎡ 布幔桁架、专业舞美灯具、线阵音响与舞台设备仓（欢迎预约看样）</span></div>
+              </div>
+            </div>
+
+            <div class="contact-qr-panel">
+              <div class="qr-vip-plaque tilt-card">
+                <img src="assets/brand/logo-full.png" alt="國鈺傳媒" class="plaque-top-logo" />
+                <span class="plaque-eyebrow">GUOYU OFFICIAL WECHAT</span>
+                <h3 class="plaque-brand" data-bind="brandName">陕西国钰演艺有限公司</h3>
+                <div class="qr-box" aria-label="微信二维码展示区">
+                  <div class="qr-svg-wrap">
+                    <svg viewBox="0 0 120 120" class="qr-placeholder-svg" aria-hidden="true">
+                      <rect x="6" y="6" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="5"/>
+                      <rect x="15" y="15" width="14" height="14" rx="1.5" fill="currentColor"/>
+                      <rect x="82" y="6" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="5"/>
+                      <rect x="91" y="15" width="14" height="14" rx="1.5" fill="currentColor"/>
+                      <rect x="6" y="82" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="5"/>
+                      <rect x="15" y="91" width="14" height="14" rx="1.5" fill="currentColor"/>
+                      <rect x="48" y="10" width="8" height="8" fill="currentColor"/>
+                      <rect x="62" y="10" width="8" height="8" fill="currentColor"/>
+                      <rect x="48" y="24" width="14" height="8" fill="currentColor"/>
+                      <rect x="10" y="48" width="14" height="8" fill="currentColor"/>
+                      <rect x="32" y="48" width="8" height="20" fill="currentColor"/>
+                      <rect x="82" y="48" width="12" height="8" fill="currentColor"/>
+                      <rect x="102" y="48" width="12" height="16" fill="currentColor"/>
+                      <rect x="82" y="64" width="12" height="12" fill="currentColor"/>
+                      <rect x="48" y="82" width="12" height="12" fill="currentColor"/>
+                      <rect x="66" y="82" width="8" height="24" fill="currentColor"/>
+                      <rect x="82" y="84" width="14" height="10" fill="currentColor"/>
+                      <rect x="102" y="84" width="12" height="12" fill="currentColor"/>
+                      <rect x="82" y="102" width="32" height="10" fill="currentColor"/>
+                      <rect x="48" y="102" width="12" height="10" fill="currentColor"/>
+                    </svg>
+                    <img src="assets/brand/logo-mark-dark.png" alt="" class="qr-center-logo" aria-hidden="true" />
+                  </div>
+                  <span class="qr-badge">官方微信：<span data-bind="wechatId">WX13609176488</span></span>
+                </div>
+                <p class="qr-title">添加专属舞美统筹顾问</p>
+                <p class="qr-hint">发送「婚期 + 酒店/村镇」即刻获取同规格方案与报价</p>
+                <button type="button" class="btn btn-gold btn-block" data-copy-wechat>
+                  <span>复制微信号：<strong data-bind="wechatId">WX13609176488</strong></span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-group">
+        <div class="footer-logo-lockup">
+          <img src="assets/brand/logo-mark.png" alt="GY" class="footer-logo-mark" />
+          <img src="assets/brand/logo-text.png" alt="國鈺傳媒" class="footer-logo-calligraphy" />
+        </div>
+        <div class="footer-brand">
+          <span class="brand-name" data-bind="brandName">陕西国钰演艺有限公司</span>
+          <span class="footer-sep">❖</span>
+          <span>酒店农村婚礼布幔布置 · 专业灯光租赁 · 演出级音响 · 舞台桁架搭建</span>
+        </div>
+        <div class="footer-col-links">
+          <button type="button" data-switch-view="home">首页总览</button>
+          <button type="button" data-switch-view="catalog">方案与设备</button>
+          <button type="button" data-switch-view="schedule">吉日与口碑</button>
+          <button type="button" data-switch-view="order">选购财务单</button>
+          <button type="button" data-switch-view="support">问答与联系</button>
+          <button type="button" id="replayIntroBtn">✦ 重播开场秀</button>
+        </div>
+        <p class="footer-note">© <span id="currentYear">2026</span> <span data-bind="brandName">陕西国钰演艺有限公司</span> All Rights Reserved.</p>
+      </div>
+      <div class="footer-contact-quick">
+        <span>热线：<a href="tel:13609176488" data-phone-link data-bind="phoneDisplay">136-0917-6488</a></span>
+        <span class="footer-sep">|</span>
+        <span>微信：<span data-bind="wechatId">WX13609176488</span></span>
+        <span class="footer-sep">|</span>
+        <button type="button" class="admin-entry-btn" id="openAdminBtn">⚙ 商家后台</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 下滑自动弹出的悬浮黑金礼宾胶囊 -->
+  <div class="floating-dock" id="floatingDock" aria-label="快捷导览与咨询">
+    <button type="button" class="dock-btn dock-btn--coupon" id="dockCouponBtn" data-open-coupon title="领取专属优惠券">
+      <span aria-hidden="true">🎫</span>
+      <span class="dock-text">领 <b id="dockCouponAmount">¥600</b> 券</span>
+    </button>
+    <button type="button" class="dock-btn dock-btn--order" id="dockOrderBtn" data-switch-view="order" title="前往在线选购与财务清单">
+      <span aria-hidden="true">🧾</span>
+      <span class="dock-text">选购清单</span>
+      <b class="dock-cart-badge" id="dockCartCount" hidden>0</b>
+    </button>
+    <button type="button" class="dock-btn dock-btn--gold" data-open-contact="快速咨询档期与报价" title="微信/电话咨询">
+      <span class="dock-pulse" aria-hidden="true"></span>
+      <span class="dock-text">预约咨询</span>
+    </button>
+    <button type="button" class="dock-btn dock-btn--top" id="backToTop" title="回到顶部" aria-label="回到顶部">
+      ↑
+    </button>
+  </div>
+
+  <!-- 右侧滑出式「方案报价 & 硬核设备图鉴」速览全高抽屉 (#catalogDrawer) -->
+  <div class="drawer-backdrop" id="catalogDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <div class="drawer-title-row">
+          <div class="drawer-brand-head">
+            <img src="assets/brand/logo-mark.png" alt="" class="drawer-head-logo" aria-hidden="true" />
+            <div>
+              <span class="drawer-eyebrow">GUOYU CATALOG &amp; HARDWARE DRAWER</span>
+              <h3 class="drawer-title" id="drawerTitle">方案报价与硬核设备库</h3>
+            </div>
+          </div>
+          <button type="button" class="drawer-close" data-close-drawer aria-label="收起抽屉">
+            <span>收起</span>
+            <i aria-hidden="true">×</i>
+          </button>
+        </div>
+
+        <div class="drawer-tabs" role="tablist" aria-label="抽屉内业务分类切换" id="drawerTabs">
+          <button type="button" class="drawer-tab is-active" data-dfilter="all">全部 (11)</button>
+          <button type="button" class="drawer-tab" data-dfilter="decor">婚礼实景布置 (6)</button>
+          <button type="button" class="drawer-tab" data-dfilter="lighting">舞美灯具 (2)</button>
+          <button type="button" class="drawer-tab" data-dfilter="audio">线阵音响 (2)</button>
+          <button type="button" class="drawer-tab" data-dfilter="stage">舞台桁架 (1)</button>
+        </div>
+      </div>
+
+      <div class="drawer-body" id="drawerBody"></div>
+
+      <div class="drawer-footer">
+        <div class="drawer-footer-note">
+          <strong>支持全案定制与单项设备直租</strong>
+          <span>微信：WX13609176488 · 免费上门测量</span>
+        </div>
+        <div class="drawer-footer-actions">
+          <button type="button" class="btn btn-outline btn-sm" id="drawerGoOrderBtn">
+            <span>🧾 去结算清单 (<b id="drawerCartCount">0</b>)</span>
+          </button>
+          <button type="button" class="btn btn-gold btn-sm" id="drawerConsultBtn">复制微信咨询</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 咨询弹窗 Modal -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">×</button>
+      <span class="section-eyebrow">DIRECT VIP CONSULTATION</span>
+      <h3 class="modal-title" id="contactModalTitle">预约档期与方案报价</h3>
+      <p class="modal-topic">当前咨询意向：<strong id="modalTopicText">档期与方案咨询</strong></p>
+
+      <div class="modal-actions-stack">
+        <button type="button" class="modal-action-card" id="copyInquiryAndWechat">
+          <div>
+            <strong>一键复制微信号 + 咨询意向</strong>
+            <span id="modalWechatHint">微信号：WX13609176488 · 粘贴至微信添加</span>
+          </div>
+          <span class="action-pill">复制微信</span>
+        </button>
+
+        <a href="tel:13609176488" class="modal-action-card" data-phone-link>
+          <div>
+            <strong>直接拨打统筹顾问热线</strong>
+            <span data-bind="phoneDisplay">136-0917-6488</span>
+          </div>
+          <span class="action-pill action-pill--outline">立即拨打</span>
+        </a>
+      </div>
+
+      <p class="modal-footnote">提示：添加微信后可直接发送婚期、酒店或村镇位置及桌数，我们将快速为您核算精准明细报价。</p>
+    </div>
+  </div>
+
+  <!-- 高清大图预览 Lightbox -->
+  <div class="modal-backdrop modal-backdrop--top" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close modal-close--light" data-close-lightbox aria-label="关闭预览">×</button>
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightboxImg" />
+      </div>
+      <div class="lightbox-body">
+        <span class="lightbox-tag" id="lightboxTag"></span>
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+        <div class="lightbox-specs" id="lightboxSpecs"></div>
+        <div class="lightbox-footer">
+          <div class="price-wrap">
+            <span class="price-label">透明参考报价</span>
+            <span class="lightbox-price" id="lightboxPrice"></span>
+          </div>
+          <button type="button" class="btn btn-gold" id="lightboxConsultBtn">
+            <span>咨询此项配置</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 客户登记领取优惠券弹窗 (#couponModal) -->
+  <div class="modal-backdrop" id="couponModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="couponModalTitle">
+    <div class="modal-dialog coupon-modal-dialog">
+      <button type="button" class="modal-close" data-close-coupon aria-label="关闭领券窗口">×</button>
+
+      <div id="couponFormView">
+        <div class="coupon-mini-ticket">
+          <div class="mini-ticket-amount" id="modalCouponAmount">¥ 600</div>
+          <div class="mini-ticket-text">
+            <strong id="modalCouponTitle">新客预约锁档 · 专属舞美现金抵扣券</strong>
+            <span id="modalCouponCond">酒店/农村布幔布置或灯光音响组合满 ¥4,800 直接抵扣</span>
+          </div>
+        </div>
+
+        <h3 class="modal-title" id="couponModalTitle">填写信息 · 锁定专属优惠名额</h3>
+        <p class="modal-topic">登记后即刻生成您的专属核销码，顾问将为您免费查询档期并保留抵扣权益。</p>
+
+        <form id="couponClaimForm" class="coupon-form" novalidate>
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>您的称呼 <i>*</i></span>
+              <input type="text" name="name" id="claimName" required maxlength="30" placeholder="如：张先生 / 李女士" />
+            </label>
+            <label class="form-field">
+              <span>手机号或微信号 <i>*</i></span>
+              <input type="text" name="phone" id="claimPhone" required maxlength="30" placeholder="方便核销优惠与发报价单" />
+            </label>
+          </div>
+
+          <div class="form-row-2">
+            <label class="form-field">
+              <span>预计婚期 / 用场日期</span>
+              <input type="date" name="weddingDate" id="claimDate" />
+            </label>
+            <label class="form-field">
+              <span>场地 / 需求类型</span>
+              <select name="venueType" id="claimVenue">
+                <option value="农村自建院坝 / 大棚婚宴">农村自建院坝 / 大棚婚宴</option>
+                <option value="星级 / 本地酒店宴会厅">星级 / 本地酒店宴会厅</option>
+                <option value="女方出阁宴 / 回门宴 / 庭院喜宴">女方出阁宴 / 回门宴 / 庭院喜宴</option>
+                <option value="单租灯光 / 音响 / 舞台架子">单租灯光 / 音响 / 舞台架子</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="form-field">
+            <span>场地位置或桌数备注（选填）</span>
+            <input type="text" name="note" id="claimNote" maxlength="200" placeholder="如：XX酒店 / XX镇XX村、大约35桌、想了解布幔+音响..." />
+          </label>
+
+          <div class="form-error" id="claimFormError" role="alert"></div>
+
+          <button type="submit" class="btn btn-gold btn-block btn-lg" id="claimSubmitBtn">
+            <span>立即提交并生成专属优惠券</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+      </div>
+
+      <div id="couponSuccessView" hidden>
+        <div class="voucher-success-card">
+          <span class="success-seal">✦ 领取成功 · 已录入国钰档期系统</span>
+          <div class="success-amount" id="successCouponAmount">¥ 600</div>
+          <p class="success-title" id="successCouponTitle">新客预约锁档 · 专属舞美现金抵扣券</p>
+          <div class="voucher-code-box">
+            <span>您的专属核销码（请截图保存）</span>
+            <strong id="successVoucherCode">GY0000-0000</strong>
+          </div>
+          <p class="success-hint">我们已收到您的登记信息，统筹顾问将尽快与您联系确认档期。您也可直接复制核销码添加官方微信优先对接：</p>
+          <button type="button" class="btn btn-gold btn-block" id="copyVoucherAndWechatBtn">
+            <span>一键复制核销码与官方微信号</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 商家管理员登录弹窗 (#adminLoginModal) -->
+  <div class="modal-backdrop" id="adminLoginModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="modal-dialog admin-login-dialog">
+      <button type="button" class="modal-close" data-close-admin-login aria-label="关闭登录窗口">×</button>
+      <div class="admin-login-logo-row">
+        <img src="assets/brand/logo-mark-dark.png" alt="國鈺傳媒" class="admin-login-logo" />
+        <div>
+          <span class="section-eyebrow" style="margin-bottom:2px;">MERCHANT BACKSTAGE</span>
+          <h3 class="modal-title" id="adminLoginTitle" style="margin:0;">国钰文化传媒 · 商家管理登录</h3>
+        </div>
+      </div>
+      <p class="modal-topic">登录后可查看客户选购财务单、按需排期布置、核销领券名单，并随时修改网页报价。</p>
+
+      <form id="adminLoginForm" class="coupon-form" novalidate>
+        <label class="form-field">
+          <span>管理员账号</span>
+          <input type="text" id="adminUser" required autocomplete="username" placeholder="请输入管理员账号或手机号" />
+        </label>
+        <label class="form-field">
+          <span>登录密码</span>
+          <input type="password" id="adminPass" required autocomplete="current-password" placeholder="请输入管理密码" />
+        </label>
+        <div class="form-error" id="adminLoginError" role="alert"></div>
+        <button type="submit" class="btn btn-gold btn-block">进入商家管理后台 →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 商家全功能管理后台工作台 (#adminDashboard) -->
+  <div class="admin-dashboard-backdrop" id="adminDashboard" aria-hidden="true" role="dialog" aria-modal="true" aria-label="商家管理后台">
+    <div class="admin-workspace">
+      <header class="admin-topbar">
+        <div class="admin-topbar-brand">
+          <img src="assets/brand/logo-mark.png" alt="GY" class="admin-topbar-logo" />
+          <span class="admin-badge">后台管理中心</span>
+          <strong>国钰文化传媒 · 选购财务单、优惠券客户与站点配置系统</strong>
+        </div>
+        <div class="admin-topbar-actions">
+          <button type="button" class="btn btn-outline-light btn-xs" id="adminRefreshBtn">刷新数据</button>
+          <button type="button" class="btn btn-outline-light btn-xs" id="adminLogoutBtn">退出登录</button>
+          <button type="button" class="btn btn-gold btn-xs" id="adminCloseBtn">返回前台网页 ×</button>
+        </div>
+      </header>
+
+      <div class="admin-nav-tabs" role="tablist" id="adminNavTabs">
+        <button type="button" class="admin-nav-tab is-active" data-atab="orders">
+          🧾 客户选购与财务布置单 <span class="admin-tab-count" id="adminOrdersCountBadge">0</span>
+        </button>
+        <button type="button" class="admin-nav-tab" data-atab="leads">📋 客户领券名单</button>
+        <button type="button" class="admin-nav-tab" data-atab="coupon">🎫 优惠券设置</button>
+        <button type="button" class="admin-nav-tab" data-atab="content">✏️ 网页资料与报价修改</button>
+        <button type="button" class="admin-nav-tab" data-atab="security">🔐 账号密码</button>
+      </div>
+
+      <div class="admin-main-scroll">
+        <!-- 面板 0：客户选购配置与财务结算/派工布置单 -->
+        <section class="admin-pane is-active" data-apane="orders">
+          <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+              <span>选购清单总单数</span>
+              <strong id="ordStatTotal">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--warn">
+              <span>待确认排期布置</span>
+              <strong id="ordStatPending">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--info">
+              <span>已锁档 / 备货布置中</span>
+              <strong id="ordStatActive">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--ok">
+              <span>财务清单累计总额</span>
+              <strong id="ordStatRevenue">¥ 0</strong>
+            </div>
+          </div>
+
+          <div class="admin-toolbar">
+            <div class="admin-filter-group">
+              <label>布置状态：</label>
+              <select id="ordersStatusFilter">
+                <option value="all">全部选购清单</option>
+                <option value="pending">⏳ 待确认排期</option>
+                <option value="confirmed">💰 已确认定金/锁档</option>
+                <option value="dispatched">🚚 设备出库/按需布置中</option>
+                <option value="completed">✅ 搭建礼成/已结清</option>
+              </select>
+              <input type="search" id="ordersSearchInput" placeholder="搜索单号 / 客户姓名 / 电话 / 地址 / 设备..." />
+            </div>
+            <button type="button" class="btn btn-outline btn-xs" id="exportOrdersCsvBtn">📥 导出财务与布置总表 (CSV)</button>
+          </div>
+
+          <div class="admin-orders-list" id="adminOrdersList"></div>
+        </section>
+
+        <!-- 面板 1：客户领券留资名单 -->
+        <section class="admin-pane" data-apane="leads" hidden>
+          <div class="admin-stats-grid">
+            <div class="admin-stat-card">
+              <span>累计领券客户</span>
+              <strong id="statTotal">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--warn">
+              <span>待联系跟进</span>
+              <strong id="statPending">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--info">
+              <span>已电话/微信对接</span>
+              <strong id="statContacted">0</strong>
+            </div>
+            <div class="admin-stat-card admin-stat-card--ok">
+              <span>已签单核销</span>
+              <strong id="statRedeemed">0</strong>
+            </div>
+          </div>
+
+          <div class="admin-toolbar">
+            <div class="admin-filter-group">
+              <label>状态筛选：</label>
+              <select id="leadsStatusFilter">
+                <option value="all">全部客户</option>
+                <option value="pending">待联系跟进</option>
+                <option value="contacted">已对接</option>
+                <option value="redeemed">已签单核销</option>
+              </select>
+              <input type="search" id="leadsSearchInput" placeholder="搜索姓名 / 手机号 / 核销码 / 备注..." />
+            </div>
+            <button type="button" class="btn btn-outline btn-xs" id="exportCsvBtn">📥 导出 Excel 表格 (CSV)</button>
+          </div>
+
+          <div class="admin-leads-list" id="adminLeadsList"></div>
+        </section>
+
+        <!-- 面板 2：优惠券活动设置 -->
+        <section class="admin-pane" data-apane="coupon" hidden>
+          <form id="adminCouponForm" class="admin-settings-card">
+            <div class="admin-card-head">
+              <div>
+                <h3>前台优惠券活动设置</h3>
+                <p>修改后点击保存，前台网页横幅、悬浮领券按钮、退出挽留页与领券弹窗将立即同步更新。</p>
+              </div>
+              <label class="switch-label">
+                <input type="checkbox" id="cfgCouponEnabled" checked />
+                <span>开启前台优惠券展示</span>
+              </label>
+            </div>
+
+            <div class="form-row-3">
+              <label class="form-field">
+                <span>抵扣金额 / 面值展示</span>
+                <input type="text" id="cfgCouponAmount" placeholder="如：¥ 600 或 立减800元" required />
+              </label>
+              <label class="form-field">
+                <span>显示剩余名额（张）</span>
+                <input type="number" id="cfgCouponRemaining" min="0" max="999" />
+              </label>
+              <label class="form-field">
+                <span>按钮文字</span>
+                <input type="text" id="cfgCouponBtnText" placeholder="如：立即登记领取优惠券" />
+              </label>
+            </div>
+
+            <div class="form-row-2">
+              <label class="form-field">
+                <span>优惠券主标题</span>
+                <input type="text" id="cfgCouponTitle" required />
+              </label>
+              <label class="form-field">
+                <span>顶部金色小标签</span>
+                <input type="text" id="cfgCouponTag" />
+              </label>
+            </div>
+
+            <label class="form-field">
+              <span>使用条件与赠送权益说明</span>
+              <input type="text" id="cfgCouponCondition" required />
+            </label>
+
+            <div class="admin-save-bar">
+              <button type="submit" class="btn btn-gold">💾 保存优惠券设置并立即生效</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- 面板 3：网页联系方式、方案报价与荣誉修改 -->
+        <section class="admin-pane" data-apane="content" hidden>
+          <form id="adminContentForm" class="admin-content-stack">
+            <div class="admin-settings-card">
+              <h3>1. 公司基础信息与联系方式</h3>
+              <div class="form-row-3">
+                <label class="form-field">
+                  <span>公司名称</span>
+                  <input type="text" id="cfgBrandName" required />
+                </label>
+                <label class="form-field">
+                  <span>拨号手机号码（纯数字）</span>
+                  <input type="text" id="cfgPhoneRaw" required />
+                </label>
+                <label class="form-field">
+                  <span>页面展示号码格式</span>
+                  <input type="text" id="cfgPhoneDisplay" required />
+                </label>
+              </div>
+              <div class="form-row-2">
+                <label class="form-field">
+                  <span>官方微信号</span>
+                  <input type="text" id="cfgWechatId" required />
+                </label>
+                <label class="form-field">
+                  <span>营业接单时间</span>
+                  <input type="text" id="cfgWorkHours" />
+                </label>
+              </div>
+              <div class="form-row-2">
+                <label class="form-field">
+                  <span>服务覆盖范围</span>
+                  <input type="text" id="cfgServiceArea" />
+                </label>
+                <label class="form-field">
+                  <span>仓储 / 门店地址说明</span>
+                  <input type="text" id="cfgAddress" />
+                </label>
+              </div>
+            </div>
+
+            <div class="admin-settings-card">
+              <h3>2. 十一大实景布置方案与设备参考报价修改（展厅、抽屉与选购单实时同步）</h3>
+              <div class="admin-catalog-edit-grid" id="adminCatalogEditGrid"></div>
+            </div>
+
+
+            <div class="admin-save-bar">
+              <button type="submit" class="btn btn-gold btn-lg">💾 保存全部网页内容修改并刷新前台</button>
+            </div>
+          </form>
+        </section>
+
+        <!-- 面板 4：修改后台登录账号与密码 -->
+        <section class="admin-pane" data-apane="security" hidden>
+          <form id="adminSecurityForm" class="admin-settings-card" style="max-width: 520px;">
+            <h3>修改后台管理员账号与密码</h3>
+            <p class="admin-sub-note">修改后请牢记新密码（手机号 13609176488 始终可作为备用登录账号名）。</p>
+            <label class="form-field">
+              <span>自定义登录账号名</span>
+              <input type="text" id="secUsername" value="admin" required />
+            </label>
+            <label class="form-field">
+              <span>设置新登录密码（至少 4 位）</span>
+              <input type="password" id="secNewPassword" required minlength="4" placeholder="请输入新密码" />
+            </label>
+            <div class="admin-save-bar">
+              <button type="submit" class="btn btn-gold">🔐 更新登录密码</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- 正式财务结算清单 & 工程布置报表弹窗 (#financialReportModal) -->
+  <div class="modal-backdrop modal-backdrop--report" id="financialReportModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reportDocTitle">
+    <div class="financial-sheet-wrapper">
+      <div class="report-action-topbar no-print">
+        <span class="report-sync-pill">✦ 清单已生成并同步国钰工程排期系统</span>
+        <div class="report-top-btns">
+          <button type="button" class="btn btn-outline-light btn-xs" id="copyReportTextBtn">📋 复制财务清单文本</button>
+          <button type="button" class="btn btn-gold btn-xs" id="printReportBtn">🖨️ 打印 / 存为 PDF 报表</button>
+          <button type="button" class="report-close-btn" data-close-report aria-label="关闭财务报表">关闭 ×</button>
+        </div>
+      </div>
+
+      <div class="financial-paper" id="financialPaper">
+        <img src="assets/brand/logo-mark-dark.png" alt="" class="paper-watermark-seal" aria-hidden="true" />
+        <div class="paper-header">
+          <div class="paper-brand-col paper-brand-col--with-logo">
+            <img src="assets/brand/logo-mark-dark.png" alt="國鈺傳媒" class="paper-letterhead-logo" />
+            <div>
+              <span class="paper-en-sub">GUOYU CULTURE &amp; STAGE ENGINEERING · FINANCIAL STATEMENT</span>
+              <h3 class="paper-doc-title" id="reportDocTitle">
+                <span data-bind="brandName">陕西国钰演艺有限公司</span> · 舞美选购配置与财务结算清单
+              </h3>
+            </div>
+          </div>
+          <div class="paper-meta-col">
+            <div><span>清单单号：</span><strong id="repOrderNo">GY-00000000-0000</strong></div>
+            <div><span>出单时间：</span><span id="repCreatedAt">--</span></div>
+            <div><span>单据状态：</span><em class="paper-status-badge" id="repStatusText">已登记 · 待确认排期</em></div>
+          </div>
+        </div>
+
+        <div class="paper-client-grid">
+          <div><span>客户姓名：</span><strong id="repClientName">--</strong></div>
+          <div><span>联系电话/微信：</span><strong id="repClientPhone">--</strong></div>
+          <div><span>婚期/用场日期：</span><strong id="repEventDate">--</strong></div>
+          <div><span>场地与桌数：</span><span id="repVenueType">--</span></div>
+          <div class="paper-span-2"><span>搭建详细地址：</span><strong id="repVenueAddress">--</strong></div>
+          <div class="paper-span-2"><span>布幔色系/风格：</span><span id="repDraperyColor">--</span></div>
+        </div>
+
+        <div class="paper-table-wrap">
+          <table class="financial-table">
+            <thead>
+              <tr>
+                <th style="width: 56px;">序号</th>
+                <th style="width: 110px;">业务板块</th>
+                <th>选购方案 / 硬件设备规格名称</th>
+                <th style="width: 110px; text-align: right;">单价 (元)</th>
+                <th style="width: 82px; text-align: center;">数量</th>
+                <th style="width: 120px; text-align: right;">金额小计</th>
+              </tr>
+            </thead>
+            <tbody id="repItemsTbody"></tbody>
+          </table>
+        </div>
+
+        <div class="paper-summary-grid">
+          <div class="paper-notes-col">
+            <div class="paper-note-block">
+              <strong>【现场布置要求与商议备注】</strong>
+              <p id="repSetupNote">无特殊备注，按标准规范进场搭建调试。</p>
+            </div>
+            <div class="paper-note-block" id="repDispatchBlock" hidden>
+              <strong>【工程排期与仓储配货安排】</strong>
+              <p id="repDispatchNote"></p>
+            </div>
+          </div>
+
+          <div class="paper-finance-col">
+            <div class="fin-line">
+              <span>项目配置合计：</span>
+              <strong id="repSubtotal">¥ 0</strong>
+            </div>
+            <div class="fin-line fin-line--discount" id="repDiscountLine">
+              <span>礼遇优惠抵扣<small id="repVoucherTag"></small>：</span>
+              <strong id="repDiscount">- ¥ 0</strong>
+            </div>
+            <div class="fin-line fin-line--deposit" id="repDepositLine" hidden>
+              <span>已收锁档定金：</span>
+              <strong id="repDeposit">¥ 0</strong>
+            </div>
+            <div class="fin-line fin-line--total">
+              <span>应收结算总额：</span>
+              <strong id="repFinalTotal">¥ 0</strong>
+            </div>
+            <div class="fin-upper-line">
+              <span>人民币大写：</span>
+              <strong id="repUpperTotal">零元整</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="paper-footer">
+          <div><strong>执行承接单位：</strong><span data-bind="brandName">陕西国钰演艺有限公司</span>（自有 2000㎡ 布幔声光舞台直出仓）</div>
+          <div><strong>统筹热线：</strong><span data-bind="phoneDisplay">136-0917-6488</span> &nbsp;|&nbsp; <strong>官方微信：</strong><span data-bind="wechatId">WX13609176488</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 访客专属档期礼遇领券弹窗 (#exitRetentionModal) -->
+  <div class="retention-page-backdrop" id="exitRetentionModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="retentionHeadline">
+    <div class="retention-spotlight" aria-hidden="true"></div>
+    <div class="retention-stage-card">
+      <button type="button" class="retention-top-close" data-close-retention aria-label="暂不领取并关闭">
+        <span>暂不领取</span>
+        <i aria-hidden="true">×</i>
+      </button>
+
+      <div id="retentionClaimView">
+        <div class="retention-logo-crest">
+          <img src="assets/brand/logo-mark.png" alt="國鈺傳媒" />
+        </div>
+        <span class="retention-badge">EXCLUSIVE WEDDING GIFT · 专属档期礼遇</span>
+        <h2 class="retention-headline" id="retentionHeadline">
+          离开前，免费领走您的<br />
+          <em class="text-gold-gradient" id="retAmountHighlight">¥ 600</em> 婚礼舞美现金抵扣券
+        </h2>
+        <p class="retention-sub">
+          吉日档期紧俏，10 秒登记即可锁定现金抵扣名额与<strong>免费上门勘测权益</strong>（未定档绝无任何费用）。
+        </p>
+
+        <div class="retention-ticket-strip">
+          <div class="ret-ticket-left">
+            <span>VIP CASH VOUCHER</span>
+            <strong id="retTicketAmount">¥ 600</strong>
+          </div>
+          <div class="ret-ticket-right">
+            <strong id="retTicketTitle">新客预约锁档 · 专属舞美现金抵扣券</strong>
+            <span id="retTicketCond">酒店/农村布幔布置或灯光音响组合满 ¥4,800 直接抵扣</span>
+            <em>本期仅剩 <b id="retTicketRem">12</b> 张名额</em>
+          </div>
+        </div>
+
+        <form id="retentionClaimForm" class="retention-quick-form" novalidate>
+          <div class="form-row-2">
+            <input type="text" id="retName" required maxlength="30" placeholder="您的称呼 *（如：张先生）" />
+            <input type="text" id="retPhone" required maxlength="30" placeholder="手机号或微信号 *（用于发核销码）" />
+          </div>
+          <div class="form-row-2">
+            <input type="date" id="retDate" aria-label="预计婚期" />
+            <select id="retVenue" aria-label="办酒场地类型">
+              <option value="农村自建院坝 / 大棚婚宴">农村自建院坝 / 大棚婚宴</option>
+              <option value="星级 / 本地酒店宴会厅">星级 / 本地酒店宴会厅</option>
+              <option value="女方出阁宴 / 回门宴 / 庭院喜宴">女方出阁宴 / 回门宴 / 庭院喜宴</option>
+              <option value="单租灯光 / 音响 / 舞台架子">单租灯光 / 音响 / 舞台架子</option>
+            </select>
+          </div>
+          <div class="form-error" id="retFormError" role="alert"></div>
+          <button type="submit" class="btn btn-gold btn-block btn-lg" id="retSubmitBtn">
+            <span>🎫 立即免费领券 · 锁定专属抵扣名额</span>
+            <span class="btn-arrow" aria-hidden="true">→</span>
+          </button>
+        </form>
+
+        <div class="retention-exit-foot">
+          <button type="button" class="retention-leave-link" data-close-retention>
+            暂不需要优惠，直接关闭窗口
+          </button>
+        </div>
+      </div>
+
+      <div id="retentionSuccessView" hidden>
+        <div class="voucher-success-card retention-success-inner">
+          <span class="success-seal">✦ 专属优惠锁定成功 · 已录入国钰档期系统</span>
+          <div class="success-amount" id="retSuccessAmount">¥ 600</div>
+          <p class="success-title" style="color: #fffaf0;">您的专属电子核销码已生成</p>
+          <div class="voucher-code-box">
+            <span>截图或复制核销码，选购结算或加微信直接抵扣</span>
+            <strong id="retSuccessCode">GY0000-0000</strong>
+          </div>
+          <div class="retention-success-actions">
+            <button type="button" class="btn btn-gold btn-block" id="retGoOrderBtn">
+              <span>🧾 带着优惠券去勾选选购清单</span>
+            </button>
+            <button type="button" class="btn btn-outline-light btn-block" data-close-retention>
+              <span>我已保存核销码，关闭窗口</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
